@@ -29,7 +29,7 @@
     "@mui/styled-engine-sc": "^6.4.9",
     "@parcel/watcher": "^2.6.0",
     "@testing-library/dom": "^10.4.2",
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "ajv-keywords": "^5.2.0",
     "babel-plugin-styled-components": "^2.4.0",
     "dotenv": "^17.4.2",
